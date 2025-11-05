@@ -4,7 +4,7 @@ expression: handle
 ---
 ==================
 Dumping index 0
-Root: Metadata { dimensions: 30, items: RoaringBitmap<100 values between 0 and 99>, roots: [8, 17, 24, 35, 44, 55, 64, 75, 86, 97], distance: "euclidean" }
+Root: Metadata { dimensions: 30, items: RoaringBitmap<100 values between 0 and 99 in 1 containers>, roots: [8, 17, 24, 35, 44, 55, 64, 75, 86, 97], distance: "euclidean" }
 Tree 0: Descendants(Descendants { descendants: [4, 8, 12, 18, 21, 22, 23, 24, 43, 47, 51, 56, 58, 59, 61, 64, 73, 76, 78, 80, 82, 83, 87] })
 Tree 1: Descendants(Descendants { descendants: [15, 17, 20, 32, 37, 38, 49, 52, 53, 54, 55, 57, 60, 68, 71, 75, 77, 79, 84, 88, 94, 95] })
 Tree 2: SplitPlaneNormal(SplitPlaneNormal<euclidean> { left: Tree(0), right: Tree(1), normal: [-0.2169, 0.0505, 0.0138, 0.1637, -0.1566, -0.2702, 0.1215, 0.0399, 0.3132, 0.3827, "other ..."] })
